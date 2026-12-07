@@ -3,1000 +3,307 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kütahya DPÜ & Yoncalı Gezisi Kayıt Formu | Şeyh Edebali AİHL</title>
+  <title>Kütahya DPÜ & Yoncalı Gezisi Kayıt Formu</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-          },
-          colors: {
-            navy: {
-              DEFAULT: '#0E4468',
-              dark: '#092E47',
-              light: '#165A87',
-            },
-            cream: {
-              DEFAULT: '#FBF6EC',
-              dark: '#F3E9D4',
-            },
-            amberGold: {
-              DEFAULT: '#D99B26',
-              light: '#F7E7C4',
-            },
-            coral: {
-              DEFAULT: '#D94E41',
-              dark: '#B83B30',
-            }
-          }
-        }
-      }
-    };
-  </script>
   <style>
-    /* Özel kaydırma çubuğu ve yumuşak geçişler */
-    body {
-      background-color: #FBF6EC;
-      color: #1E293B;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .brush-banner {
-      background: linear-gradient(135deg, #0E4468 0%, #155A8A 100%);
-      position: relative;
-    }
-    .pattern-overlay {
-      background-image: radial-gradient(rgba(217, 155, 38, 0.14) 1px, transparent 1px);
-      background-size: 18px 18px;
-    }
-    input:focus, select:focus {
-      outline: none;
-      border-color: #0E4468;
-      box-shadow: 0 0 0 3px rgba(14, 68, 104, 0.15);
-    }
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', sans-serif; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between pattern-overlay">
+<body class="bg-slate-100 text-slate-800 min-h-screen py-6 px-3 sm:px-6">
 
-  <!-- Üst Bilgilendirme & Afiş Başlık Kartı -->
-  <header class="w-full max-w-2xl mx-auto px-4 pt-5 pb-3">
-    <div class="rounded-2xl overflow-hidden shadow-xl border border-amberGold/30 bg-white">
-      <!-- Üst Okul Şeridi -->
-      <div class="bg-cream-dark/80 border-b border-amberGold/25 px-4 py-2.5 text-center">
-        <p class="text-[11px] sm:text-xs font-extrabold tracking-widest text-navy uppercase">
-          Şeyh Edebali Anadolu İmam Hatip Lisesi
-        </p>
-        <p class="text-[10px] sm:text-xs font-semibold tracking-[0.25em] text-amberGold uppercase mt-0.5">
-          — Gezi Kulübü —
-        </p>
+  <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+    <!-- Üst Kurum Bandı -->
+    <div class="bg-[#fdf6e7] border-b border-amber-200 py-3 px-4 text-center">
+      <p class="text-xs sm:text-sm font-extrabold tracking-wider text-[#0f3d68] uppercase">
+        ŞEYH EDEBALİ ANADOLU İMAM HATİP LİSESİ
+      </p>
+      <p class="text-[11px] font-semibold tracking-widest text-amber-700 mt-0.5">
+        — GEZİ KULÜBÜ —
+      </p>
+    </div>
+
+    <!-- Afiş Başlık Bölümü -->
+    <div class="bg-gradient-to-br from-[#0f4375] via-[#13528c] to-[#0a2f54] text-white p-6 sm:p-8 text-center relative">
+      <span class="inline-block bg-white/15 backdrop-blur-sm text-amber-200 text-xs font-medium px-3.5 py-1 rounded-full mb-3 border border-white/20">
+        🎓 Tarihini, Kültürünü, Üniversitelerini Keşfet
+      </span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+        KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ
+        <span class="block text-amber-400 mt-1">TANITIM GEZİSİ</span>
+      </h1>
+      <div class="mt-3 inline-block bg-white text-[#0f4375] font-bold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow">
+        ve Yoncalı Termal Kaplıcaları
       </div>
 
-      <!-- Ana Başlık Alanı -->
-      <div class="brush-banner px-5 py-6 sm:px-8 sm:py-7 text-center text-white">
-        <div class="inline-flex items-center gap-1.5 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-3 py-1 text-xs font-medium text-amberGold-light mb-3">
-          <span>🎓</span>
-          <span>Tarihini, Kültürünü, Üniversitelerini Keşfet</span>
-        </div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-white">
-          KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ
-          <span class="block text-amberGold mt-1">TANITIM GEZİSİ</span>
-        </h1>
-        <div class="mt-2.5 inline-block bg-white text-navy font-bold text-sm sm:text-base px-4 py-1 rounded-full shadow-sm">
-          ve Yoncalı Termal Kaplıcaları
-        </div>
-      </div>
-
-      <!-- Özet Bilgi Hapları (Tarih, Ücret, Konaklama) -->
-      <div class="p-4 sm:p-5 bg-white">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-          <!-- Tarih -->
-          <div class="flex items-center gap-3 bg-navy text-white rounded-xl p-3 shadow-sm">
-            <div class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0 text-lg">
-              📅
-            </div>
-            <div>
-              <div class="text-[10px] uppercase tracking-wider text-blue-200 font-semibold">Gezi Tarihi</div>
-              <div class="text-sm font-extrabold">18 - 19 Aralık 2026</div>
-            </div>
-          </div>
-
-          <!-- Ücret -->
-          <div class="flex items-center gap-3 bg-coral text-white rounded-xl p-3 shadow-sm">
-            <div class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0 text-lg">
-              💳
-            </div>
-            <div>
-              <div class="text-[10px] uppercase tracking-wider text-red-100 font-semibold">Katılım Ücreti</div>
-              <div class="text-base font-extrabold">4800 TL <span class="text-[11px] font-medium opacity-90">(Peşin)</span></div>
-            </div>
-          </div>
-
-          <!-- Konaklama -->
-          <div class="flex items-center gap-3 bg-amberGold-light text-navy-dark rounded-xl p-3 border border-amberGold/30">
-            <div class="w-9 h-9 rounded-lg bg-amberGold/25 flex items-center justify-center shrink-0 text-lg">
-              🏨
-            </div>
-            <div>
-              <div class="text-[10px] uppercase tracking-wider text-navy/70 font-semibold">Konaklama</div>
-              <div class="text-xs sm:text-sm font-extrabold">1 Gece Otel Konaklamalı</div>
-            </div>
+      <!-- 3 Bilgi Kartı -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 text-left">
+        <div class="bg-[#0a2f54]/80 border border-white/15 rounded-xl p-3 flex items-center gap-3">
+          <div class="bg-sky-500/20 p-2 rounded-lg text-lg">📅</div>
+          <div>
+            <p class="text-[10px] uppercase tracking-wider text-sky-200 font-semibold">Gezi Tarihi</p>
+            <p class="text-sm font-bold text-white">18 - 19 Aralık 2026</p>
           </div>
         </div>
-
-        <!-- Ücrete Dahil Hizmetler -->
-        <div class="mt-3.5 pt-3.5 border-t border-slate-100">
-          <p class="text-[11px] font-bold uppercase tracking-wider text-navy mb-2 flex items-center gap-1.5">
-            <span class="w-2 h-2 rounded-full bg-amberGold inline-block"></span>
-            Ücrete Dahil Hizmetler
-          </p>
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-semibold text-slate-700">
-            <div class="flex items-center gap-2 bg-cream rounded-lg px-2.5 py-2 border border-amberGold/20">
-              <span>🚌</span>
-              <span>Ulaşım</span>
-            </div>
-            <div class="flex items-center gap-2 bg-cream rounded-lg px-2.5 py-2 border border-amberGold/20">
-              <span>🛏️</span>
-              <span>Otel Konaklaması</span>
-            </div>
-            <div class="flex items-center gap-2 bg-cream rounded-lg px-2.5 py-2 border border-amberGold/20">
-              <span>🍳</span>
-              <span>1 Sabah Kahvaltısı</span>
-            </div>
-            <div class="flex items-center gap-2 bg-cream rounded-lg px-2.5 py-2 border border-amberGold/20">
-              <span>🍽️</span>
-              <span>1 Akşam Yemeği</span>
-            </div>
+        <div class="bg-[#b93829] border border-red-300/30 rounded-xl p-3 flex items-center gap-3 shadow-md">
+          <div class="bg-white/20 p-2 rounded-lg text-lg">💳</div>
+          <div>
+            <p class="text-[10px] uppercase tracking-wider text-red-100 font-semibold">Katılım Ücreti</p>
+            <p class="text-sm font-extrabold text-white">4800 TL <span class="text-[11px] font-normal">(Peşin)</span></p>
+          </div>
+        </div>
+        <div class="bg-[#fdf6e7] text-slate-800 rounded-xl p-3 flex items-center gap-3 shadow-md">
+          <div class="bg-amber-200/70 p-2 rounded-lg text-lg">🏨</div>
+          <div>
+            <p class="text-[10px] uppercase tracking-wider text-amber-800 font-semibold">Konaklama</p>
+            <p class="text-sm font-bold text-[#0f4375]">1 Gece Otel Konaklamalı</p>
           </div>
         </div>
       </div>
     </div>
-  </header>
 
-  <!-- Ana İçerik: Kayıt Formu veya Onay Ekranı -->
-  <main class="w-full max-w-2xl mx-auto px-4 py-3 flex-grow">
-    <!-- Canlı Durum Bildirimi -->
-    <div id="toastBanner" class="hidden mb-4 rounded-xl p-3.5 text-sm font-medium shadow-md border transition-all"></div>
-
-    <!-- Öğrenci Kayıt Form Kartı -->
-    <section id="formCard" class="bg-white rounded-2xl shadow-lg border border-slate-200/80 p-5 sm:p-7">
-      <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
-        <div>
-          <h2 class="text-lg sm:text-xl font-extrabold text-navy">Öğrenci Başvuru Formu</h2>
-          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
-            Otel konaklaması ve seyahat sigortası için bilgilerinizi eksiksiz doldurunuz.
-          </p>
-        </div>
-        <span class="hidden sm:inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
-          Kayıtlar Açık
-        </span>
+    <!-- Kayıt Formu -->
+    <form id="geziForm" class="p-6 sm:p-8 space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="text-lg font-bold text-slate-800">Öğrenci Ön Kayıt Formu</h2>
+        <p class="text-xs text-slate-500 mt-0.5">Lütfen tüm bilgileri kimlik belgenize uygun ve eksiksiz doldurunuz.</p>
       </div>
 
-      <form id="tripRegistrationForm" novalidate class="space-y-4">
-        <!-- Satır 1: Sınıf ve Okul No -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Sınıf / Şube *</label>
+          <select id="sinif" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] focus:border-[#0f4375] outline-none">
+            <option value="">Sınıfınızı Seçiniz...</option>
+            <option>9/A</option><option>9/B</option><option>9/C</option><option>9/D</option>
+            <option>10/A</option><option>10/B</option><option>10/C</option><option>10/D</option>
+            <option>11/A</option><option>11/B</option><option>11/C</option><option>11/D</option>
+            <option>12/A</option><option>12/B</option><option>12/C</option><option>12/D</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Okul Numarası *</label>
+          <input type="text" id="okulNo" required placeholder="Örn: 412" inputmode="numeric"
+            class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Öğrenci Adı Soyadı *</label>
+        <input type="text" id="adSoyad" required placeholder="Adınız ve Soyadınız"
+          class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">T.C. Kimlik No *</label>
+          <input type="text" id="tcNo" required maxlength="11" minlength="11" pattern="\d{11}" placeholder="11 Haneli T.C." inputmode="numeric"
+            class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Doğum Tarihi *</label>
+          <input type="date" id="dogumTarihi" required
+            class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Doğum Yeri *</label>
+          <input type="text" id="dogumYeri" required placeholder="Örn: Bilecik"
+            class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Öğrenci Telefon Numarası *</label>
+        <input type="tel" id="ogrenciTel" required placeholder="05XX XXX XX XX" inputmode="tel"
+          class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
+      </div>
+
+      <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-4 space-y-4">
+        <p class="text-xs font-extrabold text-amber-900 uppercase tracking-wide">👨‍👩‍👧 Veli İletişim Bilgileri</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label for="sinif" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-              Sınıf / Şube <span class="text-coral">*</span>
-            </label>
-            <select id="sinif" name="sinif" required
-              class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition">
-              <option value="">Sınıfınızı Seçiniz...</option>
-              <optgroup label="9. Sınıflar">
-                <option value="9-A">9-A</option>
-                <option value="9-B">9-B</option>
-                <option value="9-C">9-C</option>
-                <option value="9-D">9-D</option>
-                <option value="9-E">9-E</option>
-              </optgroup>
-              <optgroup label="10. Sınıflar">
-                <option value="10-A">10-A</option>
-                <option value="10-B">10-B</option>
-                <option value="10-C">10-C</option>
-                <option value="10-D">10-D</option>
-                <option value="10-E">10-E</option>
-              </optgroup>
-              <optgroup label="11. Sınıflar">
-                <option value="11-A">11-A</option>
-                <option value="11-B">11-B</option>
-                <option value="11-C">11-C</option>
-                <option value="11-D">11-D</option>
-                <option value="11-E">11-E</option>
-              </optgroup>
-              <optgroup label="12. Sınıflar">
-                <option value="12-A">12-A</option>
-                <option value="12-B">12-B</option>
-                <option value="12-C">12-C</option>
-                <option value="12-D">12-D</option>
-                <option value="12-E">12-E</option>
-              </optgroup>
-            </select>
-            <p class="error-msg text-xs text-coral mt-1 hidden"></p>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Veli Adı Soyadı *</label>
+            <input type="text" id="veliAdSoyad" required placeholder="Veli Adı Soyadı"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
           </div>
-
           <div>
-            <label for="okulNo" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-              Okul Numarası <span class="text-coral">*</span>
-            </label>
-            <input type="text" id="okulNo" name="okulNo" inputmode="numeric" placeholder="Örn: 412" required
-              class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-            <p class="error-msg text-xs text-coral mt-1 hidden"></p>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Veli Telefon Numarası *</label>
+            <input type="tel" id="veliTel" required placeholder="05XX XXX XX XX" inputmode="tel"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:ring-2 focus:ring-[#0f4375] outline-none" />
           </div>
         </div>
-
-        <!-- Satır 2: Ad Soyad -->
-        <div>
-          <label for="adSoyad" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-            Öğrenci Adı Soyadı <span class="text-coral">*</span>
-          </label>
-          <input type="text" id="adSoyad" name="adSoyad" placeholder="Kimlikte yazdığı şekliyle Ad Soyad" required
-            class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-          <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-        </div>
-
-        <!-- Satır 3: T.C. Kimlik No -->
-        <div>
-          <label for="tcNo" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-            T.C. Kimlik Numarası <span class="text-coral">*</span>
-          </label>
-          <input type="text" id="tcNo" name="tcNo" inputmode="numeric" maxlength="11" placeholder="11 haneli T.C. Kimlik No" required
-            class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 tracking-wider transition" />
-          <p class="text-[11px] text-slate-400 mt-1">Otel giriş kaydı ve zorunlu seyahat sigortası için gereklidir.</p>
-          <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-        </div>
-
-        <!-- Satır 4: Doğum Tarihi ve Doğum Yeri -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label for="dogumTarihi" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-              Doğum Tarihi <span class="text-coral">*</span>
-            </label>
-            <input type="date" id="dogumTarihi" name="dogumTarihi" required
-              class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-            <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-          </div>
-
-          <div>
-            <label for="dogumYeri" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-              Doğum Yeri <span class="text-coral">*</span>
-            </label>
-            <input type="text" id="dogumYeri" name="dogumYeri" placeholder="Örn: Bilecik / Merkez" required
-              class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-            <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-          </div>
-        </div>
-
-        <!-- Satır 5: Öğrenci Telefon No -->
-        <div>
-          <label for="ogrenciTel" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-            Öğrenci Telefon Numarası <span class="text-coral">*</span>
-          </label>
-          <input type="tel" id="ogrenciTel" name="ogrenciTel" inputmode="tel" maxlength="14" placeholder="05XX XXX XX XX" required
-            class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-          <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-        </div>
-
-        <!-- Ayırıcı: Veli Bilgileri -->
-        <div class="pt-2">
-          <div class="flex items-center gap-2 mb-3">
-            <span class="h-px bg-slate-200 flex-grow"></span>
-            <span class="text-xs font-extrabold uppercase tracking-wider text-navy">Veli İletişim Bilgileri</span>
-            <span class="h-px bg-slate-200 flex-grow"></span>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label for="veliAdSoyad" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-                Veli Adı Soyadı <span class="text-coral">*</span>
-              </label>
-              <input type="text" id="veliAdSoyad" name="veliAdSoyad" placeholder="Anne veya Baba Ad Soyad" required
-                class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-              <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-            </div>
-
-            <div>
-              <label for="veliTel" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
-                Veli Telefon Numarası <span class="text-coral">*</span>
-              </label>
-              <input type="tel" id="veliTel" name="veliTel" inputmode="tel" maxlength="14" placeholder="05XX XXX XX XX" required
-                class="w-full rounded-xl border border-slate-300 bg-slate-50/60 px-3.5 py-3 text-sm font-medium text-slate-800 transition" />
-              <p class="error-msg text-xs text-coral mt-1 hidden"></p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Onay Kutucuğu -->
-        <div class="bg-cream rounded-xl p-3.5 border border-amberGold/30">
-          <label class="flex items-start gap-3 cursor-pointer select-none">
-            <input type="checkbox" id="onayKutusu" required
-              class="mt-0.5 w-5 h-5 rounded border-slate-300 text-navy focus:ring-navy shrink-0 cursor-pointer" />
-            <span class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              Gezi ücreti (<strong>4800 TL</strong>) ve tarihleri (<strong>18-19 Aralık 2026</strong>) hakkında velime bilgi verilmiştir; yukarıdaki kimlik ve iletişim bilgilerimin doğruluğunu onaylıyorum.
-            </span>
-          </label>
-          <p id="onayError" class="text-xs text-coral mt-1.5 hidden">Lütfen onay kutucuğunu işaretleyiniz.</p>
-        </div>
-
-        <!-- Gönder Butonu -->
-        <button type="submit" id="submitBtn"
-          class="w-full bg-navy hover:bg-navy-dark active:scale-[0.99] text-white font-bold text-base py-4 px-6 rounded-xl shadow-lg shadow-navy/25 transition flex items-center justify-center gap-2 cursor-pointer">
-          <span id="submitBtnText">Gezi Kaydını Tamamla</span>
-          <svg id="submitSpinner" class="hidden animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
-          </svg>
-        </button>
-      </form>
-    </section>
-
-    <!-- Başarılı Kayıt Özet Kartı -->
-    <section id="confirmationCard" class="hidden bg-white rounded-2xl shadow-xl border border-emerald-200 p-6 sm:p-8 text-center">
-      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4 text-3xl shadow-inner">
-        ✓
-      </div>
-      <h2 class="text-2xl font-extrabold text-navy">Kaydınız Başarıyla Alındı!</h2>
-      <p class="text-sm text-slate-600 mt-1.5 max-w-md mx-auto">
-        Bilgileriniz Gezi Kulübü kayıt listesine işlenmiştir. Kesin kayıt ve ödeme işlemleri için gezi sorumlusu öğretmeninizle iletişime geçebilirsiniz.
-      </p>
-
-      <div id="summaryDetails" class="mt-6 text-left bg-cream rounded-xl p-4 sm:p-5 border border-amberGold/30 space-y-2.5 text-sm">
-        <!-- Dinamik özet bilgileri buraya gelecek -->
       </div>
 
-      <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
-        <button type="button" id="newRegistrationBtn"
-          class="px-6 py-3 rounded-xl bg-navy hover:bg-navy-dark text-white font-semibold text-sm shadow transition cursor-pointer">
-          Yeni Öğrenci Kaydı Ekle
-        </button>
+      <div class="flex items-start gap-2.5 pt-1">
+        <input type="checkbox" id="onay" required class="mt-1 w-4 h-4 rounded text-[#0f4375] focus:ring-[#0f4375]" />
+        <label for="onay" class="text-xs text-slate-600 leading-relaxed">
+          Gezi katılım ücretinin <strong>4800 TL (Peşin)</strong> olduğunu ve verdiğim bilgilerin gezi sigortası ile resmi izin belgelerinde kullanılacağını onaylıyorum.
+        </label>
       </div>
-    </section>
-  </main>
 
-  <!-- Alt Bilgi & Yönetici / Google E-Tablo Bağlantı Alanı -->
-  <footer class="w-full max-w-2xl mx-auto px-4 py-6 text-center text-xs text-slate-500">
-    <p class="font-semibold text-navy">Şeyh Edebali Anadolu İmam Hatip Lisesi • Gezi Kulübü</p>
-    <p class="mt-1">Kütahya Dumlupınar Üniversitesi & Yoncalı Termal Kaplıcaları Gezisi (18-19 Aralık 2026)</p>
-    <div class="mt-4">
-      <button type="button" id="openAdminModalBtn"
-        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/80 hover:bg-white text-slate-600 hover:text-navy border border-slate-200 shadow-sm transition text-xs font-medium cursor-pointer">
-        <span>⚙️</span>
-        <span>Öğretmen / Yönetici Paneli & Google E-Tablo</span>
+      <button type="submit" id="submitBtn"
+        class="w-full bg-[#0f4375] hover:bg-[#0a2f54] text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition transform active:scale-[0.99] text-sm sm:text-base">
+        ✅ Gezi Ön Kaydını Tamamla
+      </button>
+
+      <div id="statusMsg" class="hidden rounded-xl p-4 text-sm font-medium text-center"></div>
+    </form>
+
+    <!-- Alt Bilgi ve Yönetici Butonu -->
+    <div class="bg-slate-50 border-t border-slate-200 px-6 py-4 text-center space-y-2">
+      <p class="text-[11px] text-slate-500">Kütahya Dumlupınar Üniversitesi & Yoncalı Termal Kaplıcaları Gezisi (18-19 Aralık 2026)</p>
+      <button type="button" onclick="openAdmin()"
+        class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#0f4375] bg-white border border-slate-300 px-3.5 py-1.5 rounded-lg shadow-sm transition">
+        ⚙️ Öğretmen / Yönetici Paneli & Google E-Tablo
       </button>
     </div>
-  </footer>
+  </div>
 
   <!-- Yönetici Modalı -->
-  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-white w-full max-w-3xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-8">
-      <!-- Modal Başlığı -->
-      <div class="bg-navy text-white px-5 py-4 flex items-center justify-between">
-        <div class="flex items-center gap-2">
-          <span>📋</span>
-          <h3 class="font-bold text-base sm:text-lg">Gezi Kulübü Yönetici Paneli</h3>
-        </div>
-        <button type="button" id="closeAdminModalBtn" class="text-white/80 hover:text-white text-xl font-bold px-2 cursor-pointer">
-          ✕
-        </button>
+  <div id="adminModal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="bg-[#0f4375] text-white px-6 py-4 flex items-center justify-between">
+        <h3 class="font-bold text-base">📋 Gezi Kulübü Yönetici Paneli</h3>
+        <button onclick="closeAdmin()" class="text-white/80 hover:text-white text-xl font-bold">&times;</button>
       </div>
-
-      <!-- PIN Giriş Ekranı -->
-      <div id="adminPinSection" class="p-6 sm:p-8 text-center max-w-sm mx-auto">
-        <div class="w-12 h-12 rounded-full bg-amberGold-light text-navy flex items-center justify-center mx-auto mb-3 text-xl">
-          🔒
+      <div class="p-6 space-y-4">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-xs text-emerald-900">
+          <strong>✅ Google E-Tablolar Canlı Bağlantısı Aktif!</strong><br />
+          Tüm öğrenci kayıtları otomatik olarak <strong>DPU_Yoncali_Gezi_Kayitlari</strong> tablonuza aktarılmaktadır.
         </div>
-        <h4 class="font-bold text-navy text-base">Öğretmen Doğrulaması</h4>
-        <p class="text-xs text-slate-500 mt-1 mb-4">Kayıt listesini görmek ve Google E-Tablo bağlantısını yönetmek için şifreyi giriniz. (Varsayılan PIN: <strong>1453</strong>)</p>
-        <input type="password" id="adminPinInput" inputmode="numeric" maxlength="6" placeholder="PIN Giriniz"
-          class="w-full text-center tracking-widest text-lg font-bold rounded-xl border border-slate-300 px-4 py-2.5 mb-3" />
-        <p id="pinError" class="text-xs text-coral mb-3 hidden">Hatalı şifre girdiniz.</p>
-        <button type="button" id="verifyPinBtn"
-          class="w-full bg-navy hover:bg-navy-dark text-white font-bold py-2.5 rounded-xl text-sm transition cursor-pointer">
-          Panele Giriş Yap
-        </button>
-      </div>
-
-      <!-- Yönetici İçerik Ekranı -->
-      <div id="adminDashboardSection" class="hidden p-5 sm:p-6 space-y-6 max-h-[80vh] overflow-y-auto">
-        <!-- Sekme Butonları -->
-        <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
-          <button type="button" data-tab="recordsTab" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-bold bg-navy text-white cursor-pointer">
-            Kayıtlı Öğrenciler (<span id="recordCountBadge">0</span>)
-          </button>
-          <button type="button" data-tab="sheetsTab" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
-            Google E-Tablolar Otomatik Bağlantı
-          </button>
+        <div class="flex flex-wrap gap-2 justify-between items-center">
+          <p class="text-sm font-bold text-slate-700">Bu Cihazdaki Kayıtlar: <span id="localCount">0</span></p>
+          <div class="flex gap-2">
+            <button onclick="exportCSV()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-2 rounded-lg">
+              📥 Excel (CSV) İndir
+            </button>
+            <button onclick="clearLocal()" class="bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold px-3 py-2 rounded-lg">
+              🗑️ Listeyi Temizle
+            </button>
+          </div>
         </div>
-
-        <!-- Sekme 1: Kayıtlı Öğrenciler ve Excel İndirme -->
-        <div id="recordsTab" class="space-y-4">
-          <div class="flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
-            <input type="text" id="searchRecordsInput" placeholder="Ad, sınıf veya okul no ile ara..."
-              class="rounded-xl border border-slate-300 px-3.5 py-2 text-xs sm:text-sm flex-grow" />
-            <div class="flex gap-2">
-              <button type="button" id="exportCsvBtn"
-                class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2 rounded-xl text-xs flex items-center gap-1.5 shadow-sm cursor-pointer">
-                <span>📥</span>
-                <span>Excel (CSV) İndir</span>
-              </button>
-              <button type="button" id="clearRecordsBtn"
-                class="bg-red-50 hover:bg-red-100 text-coral font-bold px-3 py-2 rounded-xl text-xs border border-red-200 cursor-pointer">
-                Listeyi Temizle
-              </button>
-            </div>
-          </div>
-
-          <div class="overflow-x-auto border border-slate-200 rounded-xl">
-            <table class="w-full text-left border-collapse text-xs">
-              <thead>
-                <tr class="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
-                  <th class="p-2.5">Sınıf</th>
-                  <th class="p-2.5">No</th>
-                  <th class="p-2.5">Ad Soyad</th>
-                  <th class="p-2.5">T.C. Kimlik</th>
-                  <th class="p-2.5">Doğum T. / Yeri</th>
-                  <th class="p-2.5">Öğrenci Tel</th>
-                  <th class="p-2.5">Veli Ad Soyad</th>
-                  <th class="p-2.5">Veli Tel</th>
-                </tr>
-              </thead>
-              <tbody id="recordsTableBody" class="divide-y divide-slate-100">
-                <!-- Kayıt satırları buraya gelecek -->
-              </tbody>
-            </table>
-          </div>
-          <p id="emptyRecordsMsg" class="text-center text-xs text-slate-400 py-6 hidden">
-            Henüz bu cihazda kayıtlı öğrenci bulunmuyor.
-          </p>
-        </div>
-
-        <!-- Sekme 2: Google E-Tablolar Entegrasyonu -->
-        <div id="sheetsTab" class="hidden space-y-4 text-xs sm:text-sm text-slate-700">
-          <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
-            <h5 class="font-bold text-navy mb-1">Google E-Tablolar'a Canlı Veri Aktarımı Nasıl Kurulur?</h5>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Öğrencilerin kendi telefonlarından girdikleri bilgilerin doğrudan sizin Google Drive'ınızdaki Excel tablosuna düşmesi için aşağıdaki Web App URL alanına Google Apps Script bağlantınızı yapıştırmanız yeterlidir.
-            </p>
-          </div>
-
-          <div>
-            <label for="webhookUrlInput" class="block text-xs font-bold text-slate-700 mb-1.5">
-              Google Apps Script Web Uygulaması URL'si:
-            </label>
-            <div class="flex flex-col sm:flex-row gap-2">
-              <input type="url" id="webhookUrlInput" placeholder="https://script.google.com/macros/s/..../exec"
-                class="flex-grow rounded-xl border border-slate-300 px-3.5 py-2.5 text-xs" />
-              <button type="button" id="saveWebhookBtn"
-                class="bg-navy hover:bg-navy-dark text-white font-bold px-5 py-2.5 rounded-xl text-xs cursor-pointer">
-                Bağlantıyı Kaydet
-              </button>
-            </div>
-            <p id="webhookStatusMsg" class="text-xs text-emerald-600 font-semibold mt-1.5 hidden"></p>
-          </div>
-
-          <div class="border border-slate-200 rounded-xl p-4 bg-slate-50 space-y-2.5">
-            <div class="flex items-center justify-between">
-              <span class="font-bold text-xs text-navy">Adım Adım Kurulum & Hazır Script Kodu</span>
-              <button type="button" id="copyScriptCodeBtn"
-                class="bg-white hover:bg-slate-100 text-navy border border-slate-300 font-bold px-3 py-1 rounded-lg text-xs cursor-pointer">
-                Kodu Kopyala
-              </button>
-            </div>
-            <ol class="list-decimal list-inside text-xs text-slate-600 space-y-1">
-              <li>Google Drive'da yeni bir <strong>Google E-Tablo</strong> açın.</li>
-              <li>Üst menüden <strong>Uzantılar &gt; Apps Script</strong> yolunu izleyin.</li>
-              <li>Açılan ekrandaki kodları silip aşağıdaki kodu yapıştırın ve kaydedin.</li>
-              <li>Sağ üstten <strong>Dağıt &gt; Yeni dağıtım</strong> seçin, tür olarak <strong>Web uygulaması</strong> seçip erişimi <strong>"Herkes"</strong> yapın.</li>
-              <li>Verilen <code>/exec</code> ile biten linki yukarıdaki kutuya yapıştırıp kaydedin.</li>
-            </ol>
-            <textarea id="appsScriptCodeArea" readonly rows="8"
-              class="w-full font-mono text-[11px] bg-slate-900 text-emerald-300 rounded-lg p-3 leading-relaxed">function doPost(e) {
-  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
-  var data = JSON.parse(e.postData.contents);
-  if (sheet.getLastRow() === 0) {
-    sheet.appendRow(["Kayıt Zamanı", "Sınıf", "Okul No", "Ad Soyad", "T.C. Kimlik No", "Doğum Tarihi", "Doğum Yeri", "Öğrenci Tel", "Veli Ad Soyad", "Veli Tel"]);
-  }
-  sheet.appendRow([
-    new Date().toLocaleString("tr-TR"),
-    data.sinif,
-    data.okulNo,
-    data.adSoyad,
-    "'" + data.tcNo,
-    data.dogumTarihi,
-    data.dogumYeri,
-    data.ogrenciTel,
-    data.veliAdSoyad,
-    data.veliTel
-  ]);
-  return ContentService.createTextOutput(JSON.stringify({ "result": "success" })).setMimeType(ContentService.MimeType.JSON);
-}</textarea>
-          </div>
+        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-100 text-slate-700 font-bold">
+              <tr>
+                <th class="p-2.5">Sınıf</th>
+                <th class="p-2.5">No</th>
+                <th class="p-2.5">Ad Soyad</th>
+                <th class="p-2.5">T.C.</th>
+                <th class="p-2.5">Veli & Tel</th>
+              </tr>
+            </thead>
+            <tbody id="adminTableBody" class="divide-y divide-slate-200"></tbody>
+          </table>
         </div>
       </div>
     </div>
   </div>
 
   <script>
-    // Uygulama Durumu ve Sabitler
-    const STORAGE_KEY = 'seyh_edebali_kutahya_gezi_kayitlari_v1';
-    const WEBHOOK_KEY = 'seyh_edebali_kutahya_webhook_url_v1';
-    const ADMIN_PIN = '1453';
+    // Kalıcı olarak gömülü Google Apps Script Web App URL'si
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxEnzrYlFTspU_SK7mkvxtliiymIT5LRl8Li76rHA3RjRP_mcwIS6SE3rCSB1iioOvVHA/exec";
 
-    // Varsayılan Google Apps Script URL'si (Öğretmen panelinden güncellenebilir)
-    const DEFAULT_WEBHOOK_URL = '';
+    const form = document.getElementById("geziForm");
+    const statusMsg = document.getElementById("statusMsg");
+    const submitBtn = document.getElementById("submitBtn");
 
-    // DOM Elementleri
-    const form = document.getElementById('tripRegistrationForm');
-    const formCard = document.getElementById('formCard');
-    const confirmationCard = document.getElementById('confirmationCard');
-    const summaryDetails = document.getElementById('summaryDetails');
-    const toastBanner = document.getElementById('toastBanner');
-    const submitBtn = document.getElementById('submitBtn');
-    const submitBtnText = document.getElementById('submitBtnText');
-    const submitSpinner = document.getElementById('submitSpinner');
-
-    // Yardımcı Fonksiyon: Bildirim Göster
-    function showToast(message, type = 'info') {
-      toastBanner.textContent = message;
-      toastBanner.className = 'mb-4 rounded-xl p-3.5 text-xs sm:text-sm font-semibold shadow-sm border ';
-      if (type === 'error') {
-        toastBanner.className += 'bg-red-50 text-coral border-red-200';
-      } else if (type === 'success') {
-        toastBanner.className += 'bg-emerald-50 text-emerald-700 border-emerald-200';
-      } else {
-        toastBanner.className += 'bg-blue-50 text-navy border-blue-200';
-      }
-      toastBanner.classList.remove('hidden');
-      setTimeout(() => {
-        toastBanner.classList.add('hidden');
-      }, 5000);
-    }
-
-    // Türk Telefon Numarası Maskeleme (05XX XXX XX XX)
-    function formatTurkishPhone(value) {
-      let digits = value.replace(/\D/g, '');
-      if (digits.length > 0 && digits[0] !== '0') {
-        if (digits[0] === '5') {
-          digits = '0' + digits;
-        }
-      }
-      digits = digits.slice(0, 11);
-      let formatted = '';
-      if (digits.length > 0) formatted += digits.slice(0, 4);
-      if (digits.length > 4) formatted += ' ' + digits.slice(4, 7);
-      if (digits.length > 7) formatted += ' ' + digits.slice(7, 9);
-      if (digits.length > 9) formatted += ' ' + digits.slice(9, 11);
-      return formatted;
-    }
-
-    ['ogrenciTel', 'veliTel'].forEach((id) => {
-      const el = document.getElementById(id);
-      el.addEventListener('input', (e) => {
-        e.target.value = formatTurkishPhone(e.target.value);
-      });
-    });
-
-    // Sadece Rakam Girişi (Okul No ve T.C. Kimlik No)
-    document.getElementById('okulNo').addEventListener('input', (e) => {
-      e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6);
-    });
-
-    document.getElementById('tcNo').addEventListener('input', (e) => {
-      e.target.value = e.target.value.replace(/\D/g, '').slice(0, 11);
-    });
-
-    // T.C. Kimlik No Algoritma Doğrulaması
-    function isValidTCKN(tc) {
-      if (!/^[1-9][0-9]{10}$/.test(tc)) return false;
-      const digits = tc.split('').map(Number);
-      const oddSum = digits[0] + digits[2] + digits[4] + digits[6] + digits[8];
-      const evenSum = digits[1] + digits[3] + digits[5] + digits[7];
-      const digit10 = ((oddSum * 7) - evenSum) % 10;
-      const normalizedDigit10 = digit10 < 0 ? digit10 + 10 : digit10;
-      if (normalizedDigit10 !== digits[9]) return false;
-      const first10Sum = digits.slice(0, 10).reduce((acc, cur) => acc + cur, 0);
-      if (first10Sum % 10 !== digits[10]) return false;
-      return true;
-    }
-
-    // Alan Hata Gösterimi
-    function setFieldError(inputId, message) {
-      const input = document.getElementById(inputId);
-      const errorEl = input.parentElement.querySelector('.error-msg');
-      if (message) {
-        input.classList.add('border-coral');
-        if (errorEl) {
-          errorEl.textContent = message;
-          errorEl.classList.remove('hidden');
-        }
-      } else {
-        input.classList.remove('border-coral');
-        if (errorEl) {
-          errorEl.textContent = '';
-          errorEl.classList.add('hidden');
-        }
-      }
-    }
-
-    // Form Doğrulama
-    function validateForm() {
-      let isValid = true;
-
-      const sinif = document.getElementById('sinif').value.trim();
-      if (!sinif) {
-        setFieldError('sinif', 'Lütfen sınıfınızı seçiniz.');
-        isValid = false;
-      } else {
-        setFieldError('sinif', '');
-      }
-
-      const okulNo = document.getElementById('okulNo').value.trim();
-      if (!okulNo || okulNo.length < 1) {
-        setFieldError('okulNo', 'Lütfen geçerli bir okul numarası giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('okulNo', '');
-      }
-
-      const adSoyad = document.getElementById('adSoyad').value.trim();
-      if (adSoyad.length < 4 || !adSoyad.includes(' ')) {
-        setFieldError('adSoyad', 'Lütfen adınızı ve soyadınızı tam giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('adSoyad', '');
-      }
-
-      const tcNo = document.getElementById('tcNo').value.trim();
-      if (!isValidTCKN(tcNo)) {
-        setFieldError('tcNo', 'Lütfen geçerli 11 haneli T.C. Kimlik Numaranızı giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('tcNo', '');
-      }
-
-      const dogumTarihi = document.getElementById('dogumTarihi').value;
-      if (!dogumTarihi) {
-        setFieldError('dogumTarihi', 'Lütfen doğum tarihinizi seçiniz.');
-        isValid = false;
-      } else {
-        setFieldError('dogumTarihi', '');
-      }
-
-      const dogumYeri = document.getElementById('dogumYeri').value.trim();
-      if (dogumYeri.length < 2) {
-        setFieldError('dogumYeri', 'Lütfen doğum yerinizi giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('dogumYeri', '');
-      }
-
-      const ogrenciTelDigits = document.getElementById('ogrenciTel').value.replace(/\D/g, '');
-      if (ogrenciTelDigits.length !== 11 || !ogrenciTelDigits.startsWith('05')) {
-        setFieldError('ogrenciTel', 'Lütfen 05XX XXX XX XX formatında geçerli bir numara giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('ogrenciTel', '');
-      }
-
-      const veliAdSoyad = document.getElementById('veliAdSoyad').value.trim();
-      if (veliAdSoyad.length < 4 || !veliAdSoyad.includes(' ')) {
-        setFieldError('veliAdSoyad', 'Lütfen velinizin adını ve soyadını tam giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('veliAdSoyad', '');
-      }
-
-      const veliTelDigits = document.getElementById('veliTel').value.replace(/\D/g, '');
-      if (veliTelDigits.length !== 11 || !veliTelDigits.startsWith('05')) {
-        setFieldError('veliTel', 'Lütfen 05XX XXX XX XX formatında geçerli bir veli numarası giriniz.');
-        isValid = false;
-      } else {
-        setFieldError('veliTel', '');
-      }
-
-      const onay = document.getElementById('onayKutusu').checked;
-      const onayError = document.getElementById('onayError');
-      if (!onay) {
-        onayError.classList.remove('hidden');
-        isValid = false;
-      } else {
-        onayError.classList.add('hidden');
-      }
-
-      return isValid;
-    }
-
-    // LocalStorage Yardımcıları
-    function getSavedRecords() {
-      try {
-        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-      } catch (e) {
-        return [];
-      }
-    }
-
-    function saveRecordLocally(record) {
-      const list = getSavedRecords();
-      list.unshift(record);
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
-    }
-
-    function getWebhookUrl() {
-      return localStorage.getItem(WEBHOOK_KEY) || DEFAULT_WEBHOOK_URL;
-    }
-
-    // Form Gönderme İşlemi
-    form.addEventListener('submit', async (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (!validateForm()) {
-        showToast('Lütfen kırmızı ile işaretlenen eksik veya hatalı alanları kontrol ediniz.', 'error');
-        return;
-      }
+      submitBtn.disabled = true;
+      submitBtn.textContent = "⏳ Kaydınız Gönderiliyor...";
 
-      const payload = {
-        id: Date.now(),
-        kayitZamani: new Date().toLocaleString('tr-TR'),
-        sinif: document.getElementById('sinif').value.trim(),
-        okulNo: document.getElementById('okulNo').value.trim(),
-        adSoyad: document.getElementById('adSoyad').value.trim().toLocaleUpperCase('tr-TR'),
-        tcNo: document.getElementById('tcNo').value.trim(),
-        dogumTarihi: document.getElementById('dogumTarihi').value,
-        dogumYeri: document.getElementById('dogumYeri').value.trim().toLocaleUpperCase('tr-TR'),
-        ogrenciTel: document.getElementById('ogrenciTel').value.trim(),
-        veliAdSoyad: document.getElementById('veliAdSoyad').value.trim().toLocaleUpperCase('tr-TR'),
-        veliTel: document.getElementById('veliTel').value.trim()
+      const kayit = {
+        kayitZamani: new Date().toLocaleString("tr-TR"),
+        sinif: document.getElementById("sinif").value.trim(),
+        okulNo: document.getElementById("okulNo").value.trim(),
+        adSoyad: document.getElementById("adSoyad").value.trim(),
+        tcNo: document.getElementById("tcNo").value.trim(),
+        dogumTarihi: document.getElementById("dogumTarihi").value,
+        dogumYeri: document.getElementById("dogumYeri").value.trim(),
+        ogrenciTel: document.getElementById("ogrenciTel").value.trim(),
+        veliAdSoyad: document.getElementById("veliAdSoyad").value.trim(),
+        veliTel: document.getElementById("veliTel").value.trim()
       };
 
-      submitBtn.disabled = true;
-      submitBtnText.textContent = 'Kaydediliyor...';
-      submitSpinner.classList.remove('hidden');
+      // Yerel yedek
+      const mevcut = JSON.parse(localStorage.getItem("dpu_gezi_kayitlar") || "[]");
+      mevcut.push(kayit);
+      localStorage.setItem("dpu_gezi_kayitlar", JSON.stringify(mevcut));
 
       try {
-        // 1. Yerel depolamaya kaydet
-        saveRecordLocally(payload);
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(kayit)
+        });
 
-        // 2. Eğer Google Apps Script URL tanımlıysa buluta gönder
-        const webhookUrl = getWebhookUrl();
-        if (webhookUrl) {
-          await fetch(webhookUrl, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-        }
-
-        // 3. Onay ekranını göster
-        renderConfirmation(payload);
-        formCard.classList.add('hidden');
-        confirmationCard.classList.remove('hidden');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        statusMsg.className = "rounded-xl p-4 text-sm font-semibold text-center bg-emerald-50 text-emerald-800 border border-emerald-200";
+        statusMsg.innerHTML = `🎉 Tebrikler <strong>${kayit.adSoyad}</strong>! Ön kaydınız başarıyla alındı ve Gezi Kulübü listesine eklendi.`;
+        statusMsg.classList.remove("hidden");
+        form.reset();
       } catch (err) {
-        console.error('Kayıt hatası:', err);
-        showToast('Bağlantı sırasında bir sorun oluştu ancak kaydınız yedeklendi.', 'error');
+        statusMsg.className = "rounded-xl p-4 text-sm font-semibold text-center bg-amber-50 text-amber-800 border border-amber-200";
+        statusMsg.textContent = "⚠️ Kaydınız cihaza alındı ancak bağlantı sırasında geçici bir sorun oluştu. Lütfen Gezi Kulübü öğretmenine bilgi veriniz.";
+        statusMsg.classList.remove("hidden");
       } finally {
         submitBtn.disabled = false;
-        submitBtnText.textContent = 'Gezi Kaydını Tamamla';
-        submitSpinner.classList.add('hidden');
+        submitBtn.textContent = "✅ Gezi Ön Kaydını Tamamla";
       }
     });
 
-    // Onay Özetini Oluştur
-    function renderConfirmation(data) {
-      const formattedDate = data.dogumTarihi.split('-').reverse().join('.');
-      summaryDetails.innerHTML = `
-        <div class="flex justify-between border-b border-amberGold/20 pb-2">
-          <span class="text-slate-500">Sınıf / Okul No:</span>
-          <span class="font-bold text-navy">${data.sinif} • ${data.okulNo}</span>
-        </div>
-        <div class="flex justify-between border-b border-amberGold/20 pb-2">
-          <span class="text-slate-500">Öğrenci Ad Soyad:</span>
-          <span class="font-bold text-slate-800">${data.adSoyad}</span>
-        </div>
-        <div class="flex justify-between border-b border-amberGold/20 pb-2">
-          <span class="text-slate-500">T.C. Kimlik No:</span>
-          <span class="font-bold text-slate-800">${data.tcNo}</span>
-        </div>
-        <div class="flex justify-between border-b border-amberGold/20 pb-2">
-          <span class="text-slate-500">Doğum Tarihi / Yeri:</span>
-          <span class="font-bold text-slate-800">${formattedDate} • ${data.dogumYeri}</span>
-        </div>
-        <div class="flex justify-between border-b border-amberGold/20 pb-2">
-          <span class="text-slate-500">Öğrenci Telefon:</span>
-          <span class="font-bold text-slate-800">${data.ogrenciTel}</span>
-        </div>
-        <div class="flex justify-between border-b border-amberGold/20 pb-2">
-          <span class="text-slate-500">Veli Ad Soyad:</span>
-          <span class="font-bold text-slate-800">${data.veliAdSoyad}</span>
-        </div>
-        <div class="flex justify-between">
-          <span class="text-slate-500">Veli Telefon:</span>
-          <span class="font-bold text-slate-800">${data.veliTel}</span>
-        </div>
-      `;
-    }
-
-    // Yeni Kayıt Ekle Butonu
-    document.getElementById('newRegistrationBtn').addEventListener('click', () => {
-      form.reset();
-      confirmationCard.classList.add('hidden');
-      formCard.classList.remove('hidden');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // Yönetici Modalı Kontrolleri
-    const adminModal = document.getElementById('adminModal');
-    const adminPinSection = document.getElementById('adminPinSection');
-    const adminDashboardSection = document.getElementById('adminDashboardSection');
-    const adminPinInput = document.getElementById('adminPinInput');
-    const pinError = document.getElementById('pinError');
-
-    document.getElementById('openAdminModalBtn').addEventListener('click', () => {
-      adminModal.classList.remove('hidden');
-      adminPinInput.value = '';
-      pinError.classList.add('hidden');
-      adminPinSection.classList.remove('hidden');
-      adminDashboardSection.classList.add('hidden');
-      setTimeout(() => adminPinInput.focus(), 100);
-    });
-
-    document.getElementById('closeAdminModalBtn').addEventListener('click', () => {
-      adminModal.classList.add('hidden');
-    });
-
-    function verifyAdminPin() {
-      if (adminPinInput.value.trim() === ADMIN_PIN) {
-        adminPinSection.classList.add('hidden');
-        adminDashboardSection.classList.remove('hidden');
-        document.getElementById('webhookUrlInput').value = getWebhookUrl();
-        renderAdminTable();
-      } else {
-        pinError.classList.remove('hidden');
-      }
-    }
-
-    document.getElementById('verifyPinBtn').addEventListener('click', verifyAdminPin);
-    adminPinInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') verifyAdminPin();
-    });
-
-    // Yönetici Sekme Geçişleri
-    document.querySelectorAll('.admin-tab-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.admin-tab-btn').forEach((b) => {
-          b.classList.remove('bg-navy', 'text-white');
-          b.classList.add('bg-slate-100', 'text-slate-700');
-        });
-        btn.classList.remove('bg-slate-100', 'text-slate-700');
-        btn.classList.add('bg-navy', 'text-white');
-
-        const target = btn.getAttribute('data-tab');
-        document.getElementById('recordsTab').classList.add('hidden');
-        document.getElementById('sheetsTab').classList.add('hidden');
-        document.getElementById(target).classList.remove('hidden');
-      });
-    });
-
-    // Kayıt Tablosunu Oluştur
-    function renderAdminTable(filterText = '') {
-      const records = getSavedRecords();
-      document.getElementById('recordCountBadge').textContent = records.length;
-      const tbody = document.getElementById('recordsTableBody');
-      const emptyMsg = document.getElementById('emptyRecordsMsg');
-
-      const query = filterText.toLocaleLowerCase('tr-TR');
-      const filtered = records.filter((r) =>
-        r.adSoyad.toLocaleLowerCase('tr-TR').includes(query) ||
-        r.sinif.toLocaleLowerCase('tr-TR').includes(query) ||
-        r.okulNo.includes(query) ||
-        r.tcNo.includes(query)
-      );
-
-      if (filtered.length === 0) {
-        tbody.innerHTML = '';
-        emptyMsg.classList.remove('hidden');
+    function openAdmin() {
+      const sifre = prompt("Yönetici Şifresini Giriniz:");
+      if (sifre !== "1453") {
+        if (sifre !== null) alert("Hatalı şifre!");
         return;
       }
-
-      emptyMsg.classList.add('hidden');
-      tbody.innerHTML = filtered.map((r) => `
-        <tr class="hover:bg-slate-50">
-          <td class="p-2.5 font-bold text-navy">${r.sinif}</td>
-          <td class="p-2.5">${r.okulNo}</td>
-          <td class="p-2.5 font-semibold">${r.adSoyad}</td>
-          <td class="p-2.5 font-mono">${r.tcNo}</td>
-          <td class="p-2.5">${r.dogumTarihi.split('-').reverse().join('.')} / ${r.dogumYeri}</td>
-          <td class="p-2.5 whitespace-nowrap">${r.ogrenciTel}</td>
-          <td class="p-2.5">${r.veliAdSoyad}</td>
-          <td class="p-2.5 whitespace-nowrap">${r.veliTel}</td>
-        </tr>
-      `).join('');
+      renderAdminTable();
+      document.getElementById("adminModal").classList.remove("hidden");
     }
 
-    document.getElementById('searchRecordsInput').addEventListener('input', (e) => {
-      renderAdminTable(e.target.value);
-    });
+    function closeAdmin() {
+      document.getElementById("adminModal").classList.add("hidden");
+    }
 
-    // Excel / CSV İndir
-    document.getElementById('exportCsvBtn').addEventListener('click', () => {
-      const records = getSavedRecords();
-      if (records.length === 0) {
-        showToast('İndirilecek kayıt bulunamadı.', 'error');
-        return;
-      }
+    function renderAdminTable() {
+      const liste = JSON.parse(localStorage.getItem("dpu_gezi_kayitlar") || "[]");
+      document.getElementById("localCount").textContent = liste.length;
+      const tbody = document.getElementById("adminTableBody");
+      tbody.innerHTML = liste.length === 0
+        ? `<tr><td colspan="5" class="p-4 text-center text-slate-400">Bu cihazda henüz kayıt yok (Tüm kayıtlar Google E-Tablonuza akmaktadır).</td></tr>`
+        : liste.map(k => `
+          <tr>
+            <td class="p-2.5 font-semibold">${k.sinif}</td>
+            <td class="p-2.5">${k.okulNo}</td>
+            <td class="p-2.5">${k.adSoyad}</td>
+            <td class="p-2.5">${k.tcNo}</td>
+            <td class="p-2.5">${k.veliAdSoyad} (${k.veliTel})</td>
+          </tr>`).join("");
+    }
 
-      const headers = ['Kayıt Zamanı', 'Sınıf', 'Okul No', 'Ad Soyad', 'T.C. Kimlik No', 'Doğum Tarihi', 'Doğum Yeri', 'Öğrenci Tel', 'Veli Ad Soyad', 'Veli Tel'];
-      const rows = records.map((r) => [
-        r.kayitZamani,
-        r.sinif,
-        r.okulNo,
-        r.adSoyad,
-        `="${r.tcNo}"`,
-        r.dogumTarihi.split('-').reverse().join('.'),
-        r.dogumYeri,
-        r.ogrenciTel,
-        r.veliAdSoyad,
-        r.veliTel
-      ]);
-
-      const csvContent = '\uFEFF' + [headers, ...rows]
-        .map((row) => row.map((cell) => `"${String(cell).replace(/"/g, '""')}"`).join(';'))
-        .join('\n');
-
-      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'Seyh_Edebali_AIHL_Kutahya_Gezisi_Listesi.csv';
-      document.body.appendChild(a);
+    function exportCSV() {
+      const liste = JSON.parse(localStorage.getItem("dpu_gezi_kayitlar") || "[]");
+      if (!liste.length) return alert("İndirilecek kayıt bulunamadı.");
+      const baslik = ["Kayıt Zamanı","Sınıf","Okul No","Ad Soyad","T.C. No","Doğum Tarihi","Doğum Yeri","Öğrenci Tel","Veli Ad Soyad","Veli Tel"];
+      const satirlar = liste.map(k => [k.kayitZamani, k.sinif, k.okulNo, k.adSoyad, k.tcNo, k.dogumTarihi, k.dogumYeri, k.ogrenciTel, k.veliAdSoyad, k.veliTel]);
+      const csv = "\uFEFF" + [baslik, ...satirlar].map(r => r.map(v => `"${v}"`).join(";")).join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "DPU_Gezi_Kayitlari.csv";
       a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    });
+    }
 
-    // Yerel Listeyi Temizle (Onaylı)
-    let clearConfirmState = false;
-    const clearBtn = document.getElementById('clearRecordsBtn');
-    clearBtn.addEventListener('click', () => {
-      if (!clearConfirmState) {
-        clearConfirmState = true;
-        clearBtn.textContent = 'Emin misiniz? Tekrar Tıklayın';
-        setTimeout(() => {
-          clearConfirmState = false;
-          clearBtn.textContent = 'Listeyi Temizle';
-        }, 4000);
-      } else {
-        localStorage.removeItem(STORAGE_KEY);
-        clearConfirmState = false;
-        clearBtn.textContent = 'Listeyi Temizle';
+    function clearLocal() {
+      if (confirm("Bu cihazdaki yerel liste temizlensin mi? (Google E-Tablonuzdaki veriler silinmez)")) {
+        localStorage.removeItem("dpu_gezi_kayitlar");
         renderAdminTable();
       }
-    });
-
-    // Google Apps Script Webhook Kaydet
-    document.getElementById('saveWebhookBtn').addEventListener('click', () => {
-      const url = document.getElementById('webhookUrlInput').value.trim();
-      localStorage.setItem(WEBHOOK_KEY, url);
-      const msg = document.getElementById('webhookStatusMsg');
-      msg.textContent = url
-        ? '✓ Bağlantı kaydedildi! Yeni öğrenci kayıtları otomatik olarak Google E-Tablonuza aktarılacak.'
-        : 'Bağlantı kaldırıldı. Kayıtlar sadece yerel olarak saklanacak.';
-      msg.classList.remove('hidden');
-    });
-
-    // Script Kodunu Kopyala
-    document.getElementById('copyScriptCodeBtn').addEventListener('click', () => {
-      const codeArea = document.getElementById('appsScriptCodeArea');
-      codeArea.select();
-      document.execCommand('copy');
-      const btn = document.getElementById('copyScriptCodeBtn');
-      btn.textContent = 'Kopyalandı ✓';
-      setTimeout(() => {
-        btn.textContent = 'Kodu Kopyala';
-      }, 2500);
-    });
+    }
   </script>
 </body>
 </html>
